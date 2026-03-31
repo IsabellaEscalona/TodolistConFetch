@@ -1,0 +1,13 @@
+{
+  "tareas": [
+    {
+      "title": "Hacer las cama",
+      "id": "1"
+    },
+    {
+      "title": "Buscar la tarea",
+      "id": "2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
